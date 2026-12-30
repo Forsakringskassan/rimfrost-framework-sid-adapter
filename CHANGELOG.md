@@ -2,6 +2,23 @@
 
 Changelog of rimfrost-framework-sid-adapter.
 
+## 0.1.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([70979](https://github.com/Forsakringskassan/rimfrost-framework-sid-adapter/commit/7097961154340b7) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.2 ([ff1d4](https://github.com/Forsakringskassan/rimfrost-framework-sid-adapter/commit/ff1d4ac9bfa0e57) renovate[bot])  
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.1.2 ([2f35d](https://github.com/Forsakringskassan/rimfrost-framework-sid-adapter/commit/2f35d1011ca20e1) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([59552](https://github.com/Forsakringskassan/rimfrost-framework-sid-adapter/commit/5955272e95550de) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([512f0](https://github.com/Forsakringskassan/rimfrost-framework-sid-adapter/commit/512f0814691b39f) renovate[bot])  
+## rimfrost-1_3 (2026-11-11)
+
 ## 0.0.4 (2026-11-11)
 
 ### Bug Fixes
